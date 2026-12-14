@@ -33,6 +33,9 @@ Expo changes every SDK. Before touching an Expo API, read the versioned docs for
 - Signal modules stay pure TS with tests. TDD: failing test first.
 - en + tr for every user-facing string.
 
+## Open source
+The repo is public under GPL-3.0-only (`LICENSE`). Supporter themes (music stems, extra palettes) stay out of the repo and are all rights reserved (`ASSETS.md`). Never commit them, and never add network calls, analytics or medical claims (`CONTRIBUTING.md`).
+
 ## Commands
 ```bash
 npm test               # Jest, signal modules
@@ -55,7 +58,7 @@ Decisions (Cihan's):
 
 Next:
 - [ ] M1 acceptance: the device check in NEXT_SESSION.md, on Android over USB (`npx expo run:android`). Never run yet. Don't start M2 on an unverified pipeline.
-- [ ] M2 plan, with the worklet-safety task first (NEXT_SESSION.md "Known forward-looking item").
+- [ ] M2 review: a first pass (breath clock + Skia session flow, commits `c30f9a7` and `24cfc57`) was written by Copilot in July outside the plan/review loop. It adds `'worklet'` to the turbulence/envelope/breath functions (option (a) in NEXT_SESSION.md) and passes tests + tsc, but it has never had a `dalga-reviewer` pass or a device run. Review it against spec §7 (including its reduced-motion handling) before building M3 on it.
 - [ ] M2: Skia scene, breath clock, session start/end, reduced motion.
 - [ ] M3: modes, calibration flow, in-app shake-to-launch.
 - [ ] M4: audio engine.
