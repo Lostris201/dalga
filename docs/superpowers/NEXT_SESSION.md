@@ -4,7 +4,7 @@
 
 ## Where things stand
 
-- **Repo:** https://github.com/Lostris201/dalga (private)
+- **Repo:** https://github.com/Lostris201/dalga (public, GPL-3.0 since Dec 2026)
 - **Branch:** `master`, up to date, no other branches
 - **Milestone 1 is done and merged:** Expo scaffold + the complete pure-TS signal pipeline (envelope follower, downsampler, three turbulence sources, calibration math, shake detector) + a DeviceMotion sensor bridge feeding a temporary debug screen (`app/index.tsx`).
 - 33/33 unit tests passing (`npm test`), `npx tsc --noEmit` clean, whole-branch review approved (no Critical/Important findings against the implementation).
